@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.4657293497363796,
-      "y": 0.11421319796954314,
+      "x": 0.4642857142857143,
+      "y": 0.20612813370473537,
       "uniqueID": "id-1391",
       "ioValues": [
         {
@@ -60,8 +60,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.14879906268306972,
-      "y": 0.5203045685279188,
+      "x": 0.08531746031746032,
+      "y": 0.6155988857938719,
       "uniqueID": "id-1816",
       "ioValues": [
         {
@@ -84,8 +84,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.14997070884592853,
-      "y": 0.6979695431472082,
+      "x": 0.09986772486772487,
+      "y": 0.8328690807799443,
       "uniqueID": "id-1920",
       "ioValues": [
         {
@@ -108,8 +108,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.14997070884592853,
-      "y": 0.8756345177664975,
+      "x": 0.19907407407407407,
+      "y": 0.8690807799442898,
       "uniqueID": "id-2005",
       "ioValues": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.3954305799648506,
-      "y": 0.718274111675127,
+      "x": 0.3637566137566138,
+      "y": 0.7298050139275767,
       "uniqueID": "id-2177",
       "ioValues": [
         {
@@ -180,8 +180,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.4007029876977153,
-      "y": 0.8883248730964467,
+      "x": 0.38095238095238093,
+      "y": 0.8913649025069639,
       "uniqueID": "id-2183",
       "ioValues": [
         {
@@ -228,8 +228,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.4510837727006444,
-      "y": 0.7817258883248731,
+      "x": 0.4464285714285714,
+      "y": 0.7855153203342619,
       "uniqueID": "id-2195",
       "ioValues": [
         {
@@ -243,11 +243,402 @@
       ]
     },
     {
+      "atomType": "Fusion",
+      "x": 0.5681216931216931,
+      "y": 0.4512534818941504,
+      "uniqueID": "id-2679",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": {
+            "geometry": [
+              {
+                "geometry": "rotate-move-move-cut-fuse-extrude-circle-2.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-move-extrude-rectangle-3.8-5.8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-1.9-0-0-extrude-circle-1.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30--13.5-0-0-0-0-40-0-0-45",
+                "tags": [],
+                "bom": [],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D"
+              },
+              {
+                "geometry": "rotate-move-move-cut-fuse-extrude-circle-2.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-move-extrude-rectangle-3.8-5.8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-1.9-0-0-extrude-circle-1.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30--13.5-0-0-0-0-140-0-0-45",
+                "tags": [],
+                "bom": [],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D"
+              }
+            ],
+            "plane": {
+              "origin": [
+                0,
+                0,
+                0
+              ],
+              "xDir": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "color": "#aad7f2",
+            "tags": [],
+            "bom": [],
+            "nonReplicadSerialized": {}
+          }
+        },
+        {
+          "name": "Shape 2",
+          "ioValue": {
+            "geometry": [
+              {
+                "geometry": "move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15",
+                "tags": [],
+                "bom": [
+                  "NACA 0010 airfoil profile, chord 30mm"
+                ],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D",
+                "boundingBox": {
+                  "min": [
+                    9.499999899999997,
+                    -1.4992870451746665,
+                    -10.0000001
+                  ],
+                  "max": [
+                    31.000000100000005,
+                    1.4992870451746665,
+                    30.0000001
+                  ]
+                }
+              },
+              {
+                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-90",
+                "tags": [],
+                "bom": [
+                  "NACA 0010 airfoil profile, chord 30mm"
+                ],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D",
+                "boundingBox": {
+                  "min": [
+                    -1.4992870451746656,
+                    9.499999899999997,
+                    -10.0000001
+                  ],
+                  "max": [
+                    1.4992870451746698,
+                    31.000000100000005,
+                    30.0000001
+                  ]
+                }
+              },
+              {
+                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-180",
+                "tags": [],
+                "bom": [
+                  "NACA 0010 airfoil profile, chord 30mm"
+                ],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D",
+                "boundingBox": {
+                  "min": [
+                    -31.000000100000005,
+                    -1.4992870451746654,
+                    -10.0000001
+                  ],
+                  "max": [
+                    -9.499999899999997,
+                    1.49928704517467,
+                    30.0000001
+                  ]
+                }
+              },
+              {
+                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-270",
+                "tags": [],
+                "bom": [
+                  "NACA 0010 airfoil profile, chord 30mm"
+                ],
+                "plane": {
+                  "origin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xDir": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "color": "#aad7f2",
+                "dimension": "3D",
+                "boundingBox": {
+                  "min": [
+                    -1.4992870451746731,
+                    -31.000000100000005,
+                    -10.0000001
+                  ],
+                  "max": [
+                    1.4992870451746645,
+                    -9.499999899999997,
+                    30.0000001
+                  ]
+                }
+              }
+            ],
+            "plane": {
+              "origin": [
+                0,
+                0,
+                0
+              ],
+              "xDir": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "color": "#aad7f2",
+            "tags": [],
+            "bom": [
+              "NACA 0010 airfoil profile, chord 30mm",
+              "NACA 0010 airfoil profile, chord 30mm",
+              "NACA 0010 airfoil profile, chord 30mm",
+              "NACA 0010 airfoil profile, chord 30mm"
+            ],
+            "dimension": "3D",
+            "nonReplicadSerialized": [],
+            "boundingBox": {
+              "min": [
+                -31.000000100000005,
+                -31.000000100000005,
+                -10.0000001
+              ],
+              "max": [
+                31.000000100000005,
+                31.000000100000005,
+                30.0000001
+              ]
+            }
+          }
+        },
+        {
+          "name": "Shape 3",
+          "ioValue": {
+            "geometry": "fuse-cut-extrude-circle-11-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-200-extrude-circle-9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-200-move-cut-extrude-circle-9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-extrude-circle-6-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-0-0-66",
+            "tags": [],
+            "bom": [],
+            "plane": {
+              "origin": [
+                0,
+                0,
+                0
+              ],
+              "xDir": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ]
+            },
+            "color": "#aad7f2",
+            "dimension": "3D"
+          }
+        }
+      ],
+      "unionType": "Fusion"
+    },
+    {
+      "atomType": "Tag",
+      "x": 0.6473345049794962,
+      "y": 0.1649746192893401,
+      "uniqueID": "id-2686",
+      "name": "nose",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tags": [
+        "nose"
+      ]
+    },
+    {
+      "atomType": "ExtractTag",
+      "x": 0.8029100529100529,
+      "y": 0.7158774373259054,
+      "uniqueID": "id-2689",
+      "name": "Extract nose",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tagIndex": 0,
+      "selectedTags": [
+        "nose"
+      ],
+      "includeUntagged": false,
+      "notKeepOut": false
+    },
+    {
+      "atomType": "Export",
+      "x": 0.9021164021164022,
+      "y": 0.7242339832869081,
+      "uniqueID": "id-2692",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Model_rocket",
+          "currentEquation": "Model_rocket"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Model_rocket"
+    },
+    {
+      "atomType": "Tag",
+      "x": 0.6792328042328042,
+      "y": 0.7381615598885795,
+      "uniqueID": "id-2697",
+      "name": "body",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tags": [
+        "body"
+      ]
+    },
+    {
       "atomType": "Molecule",
-      "x": 0.32630345635618047,
-      "y": 0.7131979695431473,
+      "x": 0.2724867724867725,
+      "y": 0.8969359331476323,
       "uniqueID": "id-1280",
-      "name": "Launch Lug 1",
+      "name": "Launch Lug",
       "topLevel": false,
       "allAtoms": [
         {
@@ -534,298 +925,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.32454598711189225,
-      "y": 0.9010152284263959,
-      "uniqueID": "id-2128",
-      "name": "Launch Lug 2",
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-2129",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Circle",
-          "x": 0.2671353251318102,
-          "y": 0.2690355329949239,
-          "uniqueID": "id-2130",
-          "ioValues": [
-            {
-              "name": "diameter",
-              "ioValue": 5.8
-            }
-          ]
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.3866432337434095,
-          "y": 0.2969543147208122,
-          "uniqueID": "id-2131",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": 30
-            }
-          ]
-        },
-        {
-          "atomType": "Circle",
-          "x": 0.2753368482718219,
-          "y": 0.7639593908629442,
-          "uniqueID": "id-2132",
-          "ioValues": [
-            {
-              "name": "diameter",
-              "ioValue": 3.8
-            }
-          ]
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.3753368482718219,
-          "y": 0.7639593908629442,
-          "uniqueID": "id-2133",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": 30
-            }
-          ]
-        },
-        {
-          "atomType": "Rectangle",
-          "x": 0.27650849443468073,
-          "y": 0.4289340101522843,
-          "uniqueID": "id-2134",
-          "ioValues": [
-            {
-              "name": "x length",
-              "ioValue": 3.8
-            },
-            {
-              "name": "y length",
-              "ioValue": 5.8
-            }
-          ]
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.37375512595196253,
-          "y": 0.449238578680203,
-          "uniqueID": "id-2135",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": 30
-            }
-          ]
-        },
-        {
-          "atomType": "Fusion",
-          "x": 0.4897480960749854,
-          "y": 0.32741116751269034,
-          "uniqueID": "id-2136",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-circle-2.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30",
-                "dimension": "3D",
-                "tags": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "bom": []
-              }
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": {
-                "geometry": "move-extrude-rectangle-3.8-5.8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-1.9-0-0",
-                "dimension": "3D",
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": []
-              }
-            }
-          ],
-          "unionType": "Fusion"
-        },
-        {
-          "atomType": "Move",
-          "x": 0.44112478031634444,
-          "y": 0.46192893401015234,
-          "uniqueID": "id-2137",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 1.9
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "Difference",
-          "x": 0.5711775043936731,
-          "y": 0.5609137055837563,
-          "uniqueID": "id-2138",
-          "ioValues": [
-            {
-              "name": "retain",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "remove",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.6854130052724078,
-          "y": 0.6218274111675127,
-          "uniqueID": "id-2139",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": -13.5
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 0
-            }
-          ]
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2130",
-          "ap2ID": "id-2131"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-2131",
-          "ap2ID": "id-2136"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2132",
-          "ap2ID": "id-2133"
-        },
-        {
-          "ap2Name": "remove",
-          "ap1ID": "id-2133",
-          "ap2ID": "id-2138"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2134",
-          "ap2ID": "id-2135"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2135",
-          "ap2ID": "id-2137"
-        },
-        {
-          "ap2Name": "retain",
-          "ap1ID": "id-2136",
-          "ap2ID": "id-2138"
-        },
-        {
-          "ap2Name": "Shape 3",
-          "ap1ID": "id-2137",
-          "ap2ID": "id-2136"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2138",
-          "ap2ID": "id-2139"
-        },
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-2139",
-          "ap2ID": "id-2129"
-        }
-      ],
-      "fileTypeVersion": 1
-    },
-    {
-      "atomType": "Molecule",
-      "x": 0.27006444053895723,
-      "y": 0.37817258883248733,
+      "x": 0.24338624338624337,
+      "y": 0.36211699164345407,
       "uniqueID": "id-1250",
       "name": "BodyTube",
       "topLevel": false,
@@ -1170,8 +1271,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.24077328646748683,
-      "y": 0.06852791878172589,
+      "x": 0.25396825396825395,
+      "y": 0.14763231197771587,
       "uniqueID": "id-1272",
       "name": "Nosecone*add shock cord attachment",
       "topLevel": false,
@@ -1758,8 +1859,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.05506736965436438,
-      "y": 0.33756345177664976,
+      "x": 0.025793650793650796,
+      "y": 0.777158774373259,
       "uniqueID": "id-1276",
       "name": "Fin 1",
       "topLevel": false,
@@ -2340,2104 +2441,10 @@
       "fileTypeVersion": 1
     },
     {
-      "atomType": "Molecule",
-      "x": 0.05506736965436438,
-      "y": 0.5253807106598984,
-      "uniqueID": "id-1738",
-      "name": "Fin 2",
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-1739",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.44171060339777385,
-          "y": 0.565989847715736,
-          "uniqueID": "id-1752",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 20
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 20
-            }
-          ]
-        },
-        {
-          "atomType": "Loft",
-          "x": 0.5354422964264792,
-          "y": 0.4365482233502538,
-          "uniqueID": "id-1753",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "f71f8280-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "move-a18e1e20-0-20-0-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0030"
-                ],
-                "bom": [
-                  "NACA 0030 airfoil profile, chord 10mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    20
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "closedSelection": 0
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.5377855887521968,
-          "y": 0.24111675126903556,
-          "uniqueID": "id-1754",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": -1.5
-            }
-          ]
-        },
-        {
-          "atomType": "Fusion",
-          "x": 0.6865846514352665,
-          "y": 0.3629441624365482,
-          "uniqueID": "id-1755",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "3D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--",
-                "dimension": "3D",
-                "tags": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "bom": []
-              }
-            }
-          ],
-          "unionType": "Fusion"
-        },
-        {
-          "atomType": "Rotate",
-          "x": 0.7709431751611013,
-          "y": 0.383248730964467,
-          "uniqueID": "id-1756",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "x-axis degrees",
-              "ioValue": 0
-            },
-            {
-              "name": "y-axis degrees",
-              "ioValue": 90
-            },
-            {
-              "name": "z-axis degrees",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.8605741066198008,
-          "y": 0.3883248730964467,
-          "uniqueID": "id-1757",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 11
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 15
-            }
-          ]
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.35149384885764495,
-          "y": 0.32741116751269034,
-          "uniqueID": "id-1740",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 10
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 30
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-1741",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-1742",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 30
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 10
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-1743",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-1744",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-1745",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-1742",
-              "ap2ID": "id-1741"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-1743",
-              "ap2ID": "id-1742"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-1744",
-              "ap2ID": "id-1742"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-1745",
-              "ap2ID": "id-1742"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787178722799
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.3468072642062097,
-          "y": 0.5989847715736041,
-          "uniqueID": "id-1746",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 30
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 10
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-1747",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-1748",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 10
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 30
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-1749",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-1750",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-1751",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-1748",
-              "ap2ID": "id-1747"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-1749",
-              "ap2ID": "id-1748"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-1750",
-              "ap2ID": "id-1748"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-1751",
-              "ap2ID": "id-1748"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787179036863
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1752",
-          "ap2ID": "id-1753"
-        },
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1753",
-          "ap2ID": "id-1755"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1754",
-          "ap2ID": "id-1755"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1755",
-          "ap2ID": "id-1756"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1756",
-          "ap2ID": "id-1757"
-        },
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-1757",
-          "ap2ID": "id-1739"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1740",
-          "ap2ID": "id-1753"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1740",
-          "ap2ID": "id-1754"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1746",
-          "ap2ID": "id-1752"
-        }
-      ],
-      "fileTypeVersion": 1
-    },
-    {
-      "atomType": "Molecule",
-      "x": 0.05448154657293497,
-      "y": 0.6878172588832487,
-      "uniqueID": "id-1900",
-      "name": "Fin 3",
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-1901",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.44171060339777385,
-          "y": 0.565989847715736,
-          "uniqueID": "id-1902",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 20
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 20
-            }
-          ]
-        },
-        {
-          "atomType": "Loft",
-          "x": 0.5354422964264792,
-          "y": 0.4365482233502538,
-          "uniqueID": "id-1903",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "f71f8280-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "move-a18e1e20-0-20-0-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0030"
-                ],
-                "bom": [
-                  "NACA 0030 airfoil profile, chord 10mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    20
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "closedSelection": 0
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.5377855887521968,
-          "y": 0.24111675126903556,
-          "uniqueID": "id-1904",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": -1.5
-            }
-          ]
-        },
-        {
-          "atomType": "Fusion",
-          "x": 0.6865846514352665,
-          "y": 0.3629441624365482,
-          "uniqueID": "id-1905",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "3D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--",
-                "dimension": "3D",
-                "tags": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "bom": []
-              }
-            }
-          ],
-          "unionType": "Fusion"
-        },
-        {
-          "atomType": "Rotate",
-          "x": 0.7709431751611013,
-          "y": 0.383248730964467,
-          "uniqueID": "id-1906",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "x-axis degrees",
-              "ioValue": 0
-            },
-            {
-              "name": "y-axis degrees",
-              "ioValue": 90
-            },
-            {
-              "name": "z-axis degrees",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.8605741066198008,
-          "y": 0.3883248730964467,
-          "uniqueID": "id-1907",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 11
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 15
-            }
-          ]
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.35149384885764495,
-          "y": 0.32741116751269034,
-          "uniqueID": "id-1908",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 10
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 30
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-1909",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-1910",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 30
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 10
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-1911",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-1912",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-1913",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-1910",
-              "ap2ID": "id-1909"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-1911",
-              "ap2ID": "id-1910"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-1912",
-              "ap2ID": "id-1910"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-1913",
-              "ap2ID": "id-1910"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787178722799
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.3468072642062097,
-          "y": 0.5989847715736041,
-          "uniqueID": "id-1914",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 30
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 10
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-1915",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-1916",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 10
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 30
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-1917",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-1918",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-1919",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-1916",
-              "ap2ID": "id-1915"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-1917",
-              "ap2ID": "id-1916"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-1918",
-              "ap2ID": "id-1916"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-1919",
-              "ap2ID": "id-1916"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787179036863
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1902",
-          "ap2ID": "id-1903"
-        },
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1903",
-          "ap2ID": "id-1905"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1904",
-          "ap2ID": "id-1905"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1905",
-          "ap2ID": "id-1906"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1906",
-          "ap2ID": "id-1907"
-        },
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-1907",
-          "ap2ID": "id-1901"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1908",
-          "ap2ID": "id-1903"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1908",
-          "ap2ID": "id-1904"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1914",
-          "ap2ID": "id-1902"
-        }
-      ],
-      "fileTypeVersion": 1
-    },
-    {
-      "atomType": "Molecule",
-      "x": 0.05038078500292912,
-      "y": 0.8604060913705585,
-      "uniqueID": "id-1985",
-      "name": "Fin 4",
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-1986",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.44171060339777385,
-          "y": 0.565989847715736,
-          "uniqueID": "id-1987",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 20
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 20
-            }
-          ]
-        },
-        {
-          "atomType": "Loft",
-          "x": 0.5354422964264792,
-          "y": 0.4365482233502538,
-          "uniqueID": "id-1988",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "f71f8280-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "move-a18e1e20-0-20-0-0",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0030"
-                ],
-                "bom": [
-                  "NACA 0030 airfoil profile, chord 10mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    20
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "2D"
-              }
-            },
-            {
-              "name": "Shape 3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "closedSelection": 0
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.5377855887521968,
-          "y": 0.24111675126903556,
-          "uniqueID": "id-1989",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": -1.5
-            }
-          ]
-        },
-        {
-          "atomType": "Fusion",
-          "x": 0.6865846514352665,
-          "y": 0.3629441624365482,
-          "uniqueID": "id-1990",
-          "ioValues": [
-            {
-              "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5",
-                "color": "#aad7f2",
-                "tags": [
-                  "airfoil",
-                  "naca",
-                  "naca-0010"
-                ],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "metadata": {},
-                "dimension": "3D"
-              }
-            },
-            {
-              "name": "Shape 2",
-              "ioValue": {
-                "geometry": "loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--",
-                "dimension": "3D",
-                "tags": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "bom": []
-              }
-            }
-          ],
-          "unionType": "Fusion"
-        },
-        {
-          "atomType": "Rotate",
-          "x": 0.7709431751611013,
-          "y": 0.383248730964467,
-          "uniqueID": "id-1991",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "x-axis degrees",
-              "ioValue": 0
-            },
-            {
-              "name": "y-axis degrees",
-              "ioValue": 90
-            },
-            {
-              "name": "z-axis degrees",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.8605741066198008,
-          "y": 0.3883248730964467,
-          "uniqueID": "id-1992",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 11
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 15
-            }
-          ]
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.35149384885764495,
-          "y": 0.32741116751269034,
-          "uniqueID": "id-1993",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 10
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 30
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-1994",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-1995",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 30
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 10
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-1996",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-1997",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-1998",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-1995",
-              "ap2ID": "id-1994"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-1996",
-              "ap2ID": "id-1995"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-1997",
-              "ap2ID": "id-1995"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-1998",
-              "ap2ID": "id-1995"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787178722799
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.3468072642062097,
-          "y": 0.5989847715736041,
-          "uniqueID": "id-1999",
-          "name": "naca_profile",
-          "ioValues": [
-            {
-              "name": "NACA_number",
-              "ioValue": 30
-            },
-            {
-              "name": "Cord_length",
-              "ioValue": 10
-            },
-            {
-              "name": "number_of_points",
-              "ioValue": 50
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-2000",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.27299355594610425,
-              "y": 0.29949238578680204,
-              "uniqueID": "id-2001",
-              "ioValues": [
-                {
-                  "name": "chord",
-                  "ioValue": 10
-                },
-                {
-                  "name": "numPoints",
-                  "ioValue": 50
-                },
-                {
-                  "name": "nacaNumber",
-                  "ioValue": 30
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\r\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\r\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\r\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\r\n * chord in mm.\r\n */\r\nfunction run(\r\n  chord: number = 100,\r\n  numPoints: number = 50,\r\n  nacaNumber: number = 2412,\r\n): Assembly {\r\n  const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\r\n  const maxCamber = parseInt(code[0], 10);\r\n  const camberPosition = parseInt(code[1], 10);\r\n  const thickness = parseInt(code.slice(2), 10);\r\n\r\n  const m = maxCamber / 100;\r\n  const p = camberPosition / 10;\r\n  const t = thickness / 100;\r\n\r\n  function camber(x: number): { yc: number; dyc: number } {\r\n    if (p === 0 || m === 0) return { yc: 0, dyc: 0 };\r\n    if (x < p) {\r\n      return {\r\n        yc: (m / (p * p)) * (2 * p * x - x * x),\r\n        dyc: ((2 * m) / (p * p)) * (p - x),\r\n      };\r\n    }\r\n    return {\r\n      yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\r\n      dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\r\n    };\r\n  }\r\n\r\n  function thicknessDist(x: number): number {\r\n    return (\r\n      5 *\r\n      t *\r\n      (0.2969 * Math.sqrt(x) -\r\n        0.126 * x -\r\n        0.3516 * x * x +\r\n        0.2843 * x * x * x -\r\n        0.1036 * x * x * x * x)\r\n    );\r\n  }\r\n\r\n  const xs: number[] = [];\r\n  for (let i = 0; i <= numPoints; i++) {\r\n    xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\r\n  }\r\n\r\n  const upper: [number, number][] = [];\r\n  const lower: [number, number][] = [];\r\n\r\n  for (const x of xs) {\r\n    const { yc, dyc } = camber(x);\r\n    const yt = thicknessDist(x);\r\n    const theta = Math.atan(dyc);\r\n\r\n    upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\r\n    lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\r\n  }\r\n\r\n  const points: [number, number][] = [...upper];\r\n  for (let i = numPoints - 1; i >= 1; i--) points.push(lower[i]);\r\n\r\n  let pen = replicad.draw(points[0]);\r\n  for (let i = 1; i < points.length; i++) {\r\n    pen = pen.lineTo(points[i]);\r\n  }\r\n  const profile = pen.close().translate(-chord / 2, 0);\r\n\r\n  return new Assembly({\r\n    geometry: profile,\r\n    tags: [\"airfoil\", \"naca\", `naca-${code}`],\r\n    bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\r\n  });\r\n}",
-              "compiledCode": "\"use strict\";\n/**\n * NACA 4-digit airfoil profile (2D). Pass the 4-digit code directly, e.g. 2412 or 0012.\n * Digit 1 = max camber (% chord), digit 2 = camber position (tenths of chord),\n * digits 3-4 = max thickness (% chord). Closed trailing edge.\n * chord in mm.\n */\nfunction run(chord = 100, numPoints = 50, nacaNumber = 2412) {\n    const code = Math.round(nacaNumber).toString().padStart(4, \"0\");\n    const maxCamber = parseInt(code[0], 10);\n    const camberPosition = parseInt(code[1], 10);\n    const thickness = parseInt(code.slice(2), 10);\n    const m = maxCamber / 100;\n    const p = camberPosition / 10;\n    const t = thickness / 100;\n    function camber(x) {\n        if (p === 0 || m === 0)\n            return { yc: 0, dyc: 0 };\n        if (x < p) {\n            return {\n                yc: (m / (p * p)) * (2 * p * x - x * x),\n                dyc: ((2 * m) / (p * p)) * (p - x),\n            };\n        }\n        return {\n            yc: (m / ((1 - p) * (1 - p))) * (1 - 2 * p + 2 * p * x - x * x),\n            dyc: ((2 * m) / ((1 - p) * (1 - p))) * (p - x),\n        };\n    }\n    function thicknessDist(x) {\n        return (5 *\n            t *\n            (0.2969 * Math.sqrt(x) -\n                0.126 * x -\n                0.3516 * x * x +\n                0.2843 * x * x * x -\n                0.1036 * x * x * x * x));\n    }\n    const xs = [];\n    for (let i = 0; i <= numPoints; i++) {\n        xs.push((1 - Math.cos((Math.PI * i) / numPoints)) / 2);\n    }\n    const upper = [];\n    const lower = [];\n    for (const x of xs) {\n        const { yc, dyc } = camber(x);\n        const yt = thicknessDist(x);\n        const theta = Math.atan(dyc);\n        upper.push([(x - yt * Math.sin(theta)) * chord, (yc + yt * Math.cos(theta)) * chord]);\n        lower.push([(x + yt * Math.sin(theta)) * chord, (yc - yt * Math.cos(theta)) * chord]);\n    }\n    const points = [...upper];\n    for (let i = numPoints - 1; i >= 1; i--)\n        points.push(lower[i]);\n    let pen = replicad.draw(points[0]);\n    for (let i = 1; i < points.length; i++) {\n        pen = pen.lineTo(points[i]);\n    }\n    const profile = pen.close().translate(-chord / 2, 0);\n    return new Assembly({\n        geometry: profile,\n        tags: [\"airfoil\", \"naca\", `naca-${code}`],\n        bom: [`NACA ${code} airfoil profile, chord ${chord}mm`],\n    });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.15384615384615385,
-              "uniqueID": "id-2002",
-              "name": "NACA_number"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.24615384615384617,
-              "uniqueID": "id-2003",
-              "name": "Cord_length"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.025384615384615384,
-              "y": 0.3384615384615385,
-              "uniqueID": "id-2004",
-              "name": "number_of_points"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-2001",
-              "ap2ID": "id-2000"
-            },
-            {
-              "ap2Name": "nacaNumber",
-              "ap1ID": "id-2002",
-              "ap2ID": "id-2001"
-            },
-            {
-              "ap2Name": "chord",
-              "ap1ID": "id-2003",
-              "ap2ID": "id-2001"
-            },
-            {
-              "ap2Name": "numPoints",
-              "ap1ID": "id-2004",
-              "ap2ID": "id-2001"
-            }
-          ],
-          "parentRepo": {
-            "lastFoundGit": "2026-08-19T18:23:39.128Z",
-            "privateRepo": false,
-            "repoName": "naca_profile",
-            "dateCreated": "2026-08-18T17:53:06Z",
-            "pngURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/main/project.png",
-            "readMe": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/README.md?sanitize=true",
-            "yyyy": 2026,
-            "topMoleculeID": "id-739",
-            "userSetAsThumbnail": false,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/Moldudley/naca_profile",
-            "topics": [],
-            "pullRequests": [],
-            "userSetThumbnail": true,
-            "parentRepo": null,
-            "forks": 0,
-            "dateModified": "739846",
-            "ranking": 0,
-            "searchField": "naca_profile moldudley creates a naca airfoil profile based on camber, naca number, and length ",
-            "owner": "Moldudley",
-            "description": "creates a naca airfoil profile based on camber, naca number, and length",
-            "contentURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.abundance?sanitize=true",
-            "svgURL": "https://raw.githubusercontent.com/Moldudley/naca_profile/master/project.svg?sanitize=true",
-            "isLocal": false
-          },
-          "unitsKey": "MM",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1787179036863
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1987",
-          "ap2ID": "id-1988"
-        },
-        {
-          "ap2Name": "Shape 2",
-          "ap1ID": "id-1988",
-          "ap2ID": "id-1990"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1989",
-          "ap2ID": "id-1990"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1990",
-          "ap2ID": "id-1991"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1991",
-          "ap2ID": "id-1992"
-        },
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-1992",
-          "ap2ID": "id-1986"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-1993",
-          "ap2ID": "id-1988"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1993",
-          "ap2ID": "id-1989"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-1999",
-          "ap2ID": "id-1987"
-        }
-      ],
-      "fileTypeVersion": 1
-    },
-    {
-      "atomType": "Fusion",
-      "x": 0.6373755125951963,
-      "y": 0.5329949238578681,
-      "uniqueID": "id-2679",
-      "ioValues": [
-        {
-          "name": "Shape 1",
-          "ioValue": {
-            "geometry": [
-              {
-                "geometry": "rotate-move-move-cut-fuse-extrude-circle-2.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-move-extrude-rectangle-3.8-5.8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-1.9-0-0-extrude-circle-1.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30--13.5-0-0-0-0-40-0-0-45",
-                "tags": [],
-                "bom": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D"
-              },
-              {
-                "geometry": "rotate-move-move-cut-fuse-extrude-circle-2.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-move-extrude-rectangle-3.8-5.8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30-1.9-0-0-extrude-circle-1.9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-30--13.5-0-0-0-0-140-0-0-45",
-                "tags": [],
-                "bom": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D"
-              }
-            ],
-            "plane": {
-              "origin": [
-                0,
-                0,
-                0
-              ],
-              "xDir": [
-                1,
-                0,
-                0
-              ],
-              "normal": [
-                0,
-                0,
-                1
-              ]
-            },
-            "color": "#aad7f2",
-            "tags": [],
-            "bom": [],
-            "nonReplicadSerialized": {}
-          }
-        },
-        {
-          "name": "Shape 2",
-          "ioValue": {
-            "geometry": [
-              {
-                "geometry": "move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15",
-                "tags": [],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D",
-                "boundingBox": {
-                  "min": [
-                    9.499999899999997,
-                    -1.4992870451746665,
-                    -10.0000001
-                  ],
-                  "max": [
-                    31.000000100000005,
-                    1.4992870451746665,
-                    30.0000001
-                  ]
-                }
-              },
-              {
-                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-90",
-                "tags": [],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D",
-                "boundingBox": {
-                  "min": [
-                    -1.4992870451746656,
-                    9.499999899999997,
-                    -10.0000001
-                  ],
-                  "max": [
-                    1.4992870451746698,
-                    31.000000100000005,
-                    30.0000001
-                  ]
-                }
-              },
-              {
-                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-180",
-                "tags": [],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D",
-                "boundingBox": {
-                  "min": [
-                    -31.000000100000005,
-                    -1.4992870451746654,
-                    -10.0000001
-                  ],
-                  "max": [
-                    -9.499999899999997,
-                    1.49928704517467,
-                    30.0000001
-                  ]
-                }
-              },
-              {
-                "geometry": "rotate-move-rotate-fuse-extrude-f71f8280-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--1.5-loft-f71f8280-0-move-a18e1e20-0-20-0-0-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,20],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-90-0-11-0-15-0-0-270",
-                "tags": [],
-                "bom": [
-                  "NACA 0010 airfoil profile, chord 30mm"
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "dimension": "3D",
-                "boundingBox": {
-                  "min": [
-                    -1.4992870451746731,
-                    -31.000000100000005,
-                    -10.0000001
-                  ],
-                  "max": [
-                    1.4992870451746645,
-                    -9.499999899999997,
-                    30.0000001
-                  ]
-                }
-              }
-            ],
-            "plane": {
-              "origin": [
-                0,
-                0,
-                0
-              ],
-              "xDir": [
-                1,
-                0,
-                0
-              ],
-              "normal": [
-                0,
-                0,
-                1
-              ]
-            },
-            "color": "#aad7f2",
-            "tags": [],
-            "bom": [
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm"
-            ],
-            "dimension": "3D",
-            "nonReplicadSerialized": [],
-            "boundingBox": {
-              "min": [
-                -31.000000100000005,
-                -31.000000100000005,
-                -10.0000001
-              ],
-              "max": [
-                31.000000100000005,
-                31.000000100000005,
-                30.0000001
-              ]
-            }
-          }
-        },
-        {
-          "name": "Shape 3",
-          "ioValue": {
-            "geometry": "fuse-cut-extrude-circle-11-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-200-extrude-circle-9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-200-move-cut-extrude-circle-9-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-extrude-circle-6-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-0-0-66",
-            "tags": [],
-            "bom": [],
-            "plane": {
-              "origin": [
-                0,
-                0,
-                0
-              ],
-              "xDir": [
-                1,
-                0,
-                0
-              ],
-              "normal": [
-                0,
-                0,
-                1
-              ]
-            },
-            "color": "#aad7f2",
-            "dimension": "3D"
-          }
-        }
-      ],
-      "unionType": "Fusion"
-    },
-    {
-      "atomType": "Tag",
-      "x": 0.6473345049794962,
-      "y": 0.1649746192893401,
-      "uniqueID": "id-2686",
-      "name": "nose",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "tags": [
-        "nose"
-      ]
-    },
-    {
-      "atomType": "ExtractTag",
-      "x": 0.7820738137082601,
-      "y": 0.733502538071066,
-      "uniqueID": "id-2689",
-      "name": "Extract nose",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "tagIndex": 0,
-      "selectedTags": [
-        "nose"
-      ],
-      "includeUntagged": false,
-      "notKeepOut": false
-    },
-    {
       "atomType": "Export",
-      "x": 0.8910369068541301,
-      "y": 0.7309644670050761,
-      "uniqueID": "id-2692",
+      "x": 0.7433862433862434,
+      "y": 0.9164345403899721,
+      "uniqueID": "id-3178",
       "ioValues": [
         {
           "name": "geometry",
@@ -4454,30 +2461,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "Model_rocket",
-          "currentEquation": "Model_rocket"
+          "ioValue": "Rocket Body",
+          "currentEquation": "Rocket Body"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "Model_rocket"
-    },
-    {
-      "atomType": "Tag",
-      "x": 0.690099589923843,
-      "y": 0.616751269035533,
-      "uniqueID": "id-2697",
-      "name": "body",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "tags": [
-        "body"
-      ]
+      "partName": "Rocket Body"
     }
   ],
   "allConnectors": [
@@ -4537,13 +2528,38 @@
       "ap2ID": "id-2189"
     },
     {
+      "ap2Name": "Shape 7",
+      "ap1ID": "id-2679",
+      "ap2ID": "id-1397"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2679",
+      "ap2ID": "id-2697"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-2686",
+      "ap2ID": "id-1397"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2689",
+      "ap2ID": "id-2692"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2697",
+      "ap2ID": "id-3178"
+    },
+    {
       "ap2Name": "geometry",
       "ap1ID": "id-1280",
       "ap2ID": "id-2177"
     },
     {
       "ap2Name": "geometry",
-      "ap1ID": "id-2128",
+      "ap1ID": "id-1280",
       "ap2ID": "id-2183"
     },
     {
@@ -4563,38 +2579,18 @@
     },
     {
       "ap2Name": "geometry",
-      "ap1ID": "id-1738",
+      "ap1ID": "id-1276",
       "ap2ID": "id-1816"
     },
     {
       "ap2Name": "geometry",
-      "ap1ID": "id-1900",
+      "ap1ID": "id-1276",
       "ap2ID": "id-1920"
     },
     {
       "ap2Name": "geometry",
-      "ap1ID": "id-1985",
+      "ap1ID": "id-1276",
       "ap2ID": "id-2005"
-    },
-    {
-      "ap2Name": "Shape 7",
-      "ap1ID": "id-2679",
-      "ap2ID": "id-1397"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-2679",
-      "ap2ID": "id-2697"
-    },
-    {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-2686",
-      "ap2ID": "id-1397"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-2689",
-      "ap2ID": "id-2692"
     }
   ],
   "unitsKey": "MM",
