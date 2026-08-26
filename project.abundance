@@ -500,12 +500,7 @@
             },
             "color": "#aad7f2",
             "tags": [],
-            "bom": [
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm",
-              "NACA 0010 airfoil profile, chord 30mm"
-            ],
+            "bom": [],
             "dimension": "3D",
             "nonReplicadSerialized": [],
             "boundingBox": {
@@ -632,6 +627,36 @@
       "tags": [
         "body"
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.7447089947089947,
+      "y": 0.9387186629526462,
+      "uniqueID": "id-3178",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Rocket Body",
+          "currentEquation": "Rocket Body"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Rocket Body"
     },
     {
       "atomType": "Molecule",
@@ -2439,36 +2464,6 @@
         }
       ],
       "fileTypeVersion": 1
-    },
-    {
-      "atomType": "Export",
-      "x": 0.7433862433862434,
-      "y": 0.9164345403899721,
-      "uniqueID": "id-3178",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "File Type",
-          "ioValue": "STEP",
-          "currentEquation": "STEP"
-        },
-        {
-          "name": "Resolution (dpi)",
-          "ioValue": 96
-        },
-        {
-          "name": "Part Name",
-          "ioValue": "Rocket Body",
-          "currentEquation": "Rocket Body"
-        }
-      ],
-      "type": null,
-      "resolution": 96,
-      "importIndex": 0,
-      "partName": "Rocket Body"
     }
   ],
   "allConnectors": [
